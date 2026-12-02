@@ -1,6 +1,24 @@
 {
-  "timestamp": "02-Dec-2026 00:51",
+  "timestamp": "02-Dec-2026 05:07",
   "breakouts": [],
-  "watch": [],
+  "watch": [
+    {
+      "ticker": "MANIPALHOS",
+      "price": 694.85,
+      "score": 7,
+      "age_days": 119,
+      "range_pct": 13.95,
+      "support": 633.25,
+      "resistance": 721.6,
+      "vol_ratio": 0.35,
+      "break_pct": 0,
+      "rs_score": -10.0,
+      "ema20": 688.43,
+      "ema50": 684.93,
+      "stop_loss": 633.25,
+      "target": 865.92,
+      "breaking_out": 0
+    }
+  ],
   "total_scanned": 29
 }
