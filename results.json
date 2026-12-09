@@ -1,6 +1,24 @@
 {
-  "timestamp": "08-Dec-2026 21:35",
+  "timestamp": "09-Dec-2026 17:44",
   "breakouts": [],
-  "watch": [],
+  "watch": [
+    {
+      "ticker": "MOBIKWIK",
+      "price": 217.4,
+      "score": 8,
+      "age_days": 365,
+      "range_pct": 13.98,
+      "support": 206.0,
+      "resistance": 234.8,
+      "vol_ratio": 1.29,
+      "break_pct": 0,
+      "rs_score": 11.9,
+      "ema20": 216.01,
+      "ema50": 215.98,
+      "stop_loss": 206.0,
+      "target": 281.76,
+      "breaking_out": 0
+    }
+  ],
   "total_scanned": 29
 }
