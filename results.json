@@ -1,6 +1,24 @@
 {
-  "timestamp": "16-Dec-2026 19:39",
+  "timestamp": "17-Dec-2026 10:51",
   "breakouts": [],
-  "watch": [],
+  "watch": [
+    {
+      "ticker": "SHADOWFAX",
+      "price": 332.25,
+      "score": 7,
+      "age_days": 323,
+      "range_pct": 13.55,
+      "support": 294.1,
+      "resistance": 333.95,
+      "vol_ratio": 0.79,
+      "break_pct": 0,
+      "rs_score": 36.3,
+      "ema20": 314.33,
+      "ema50": 298.84,
+      "stop_loss": 294.1,
+      "target": 400.74,
+      "breaking_out": 0
+    }
+  ],
   "total_scanned": 29
 }
