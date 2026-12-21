@@ -1,21 +1,21 @@
 {
-  "timestamp": "18-Dec-2026 15:57",
+  "timestamp": "21-Dec-2026 11:37",
   "breakouts": [],
   "watch": [
     {
       "ticker": "SHADOWFAX",
-      "price": 333.55,
+      "price": 326.1,
       "score": 7,
-      "age_days": 324,
-      "range_pct": 14.91,
-      "support": 296.75,
+      "age_days": 327,
+      "range_pct": 13.74,
+      "support": 299.8,
       "resistance": 341.0,
-      "vol_ratio": 1.07,
+      "vol_ratio": 0.62,
       "break_pct": 0,
-      "rs_score": 32.5,
-      "ema20": 316.16,
-      "ema50": 300.2,
-      "stop_loss": 296.75,
+      "rs_score": 29.6,
+      "ema20": 317.11,
+      "ema50": 301.22,
+      "stop_loss": 299.8,
       "target": 409.2,
       "breaking_out": 0
     }
